@@ -1,3 +1,3 @@
 Welcome to the cuidabrasil wiki!
 
-PesquisaDirectWifi 
+Pesquisa DirectWifi 
