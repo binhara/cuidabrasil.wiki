@@ -3,6 +3,8 @@ Docs
 
 https://forums.xamarin.com/discussion/34005/peer-to-peer-communication-between-xamarin-forms-apps
 https://devblogs.microsoft.com/xamarin/send-the-monkey-a-message-with-multipeer-connectivity/
+https://github.com/xamarin/apple-api-docs/blob/master/en/ns-MultipeerConnectivity.xml
+
 
 
 Projetos Exemplo  Android
